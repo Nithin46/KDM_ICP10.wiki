@@ -44,8 +44,13 @@ Applied the frequency and inverse document frequency on the X_test and X_train
 
 ![](https://github.com/Nithin46/KDM_ICP10/blob/main/Documents/14.png)
 
+Now, Building a deep learning model. I have selected the model as "sequential" and added 3 layers to the model with dropout values is 0.5 which means 50% of the information is getting dropped. And used the "Adam optimizer algorithm" with learning_rate=0.001. Added the early stopping with min mode and patience=2 means so that it will stop if the two consecutive 'val_loss' are increasing in order. Once done with the model building, Fitting the model.
 
+![](https://github.com/Nithin46/KDM_ICP10/blob/main/Documents/15.png)
 
+Finally, find the Test accuracy and prediction of the model.
+
+![](https://github.com/Nithin46/KDM_ICP10/blob/main/Documents/16.png)
 
 ### D. Video Link:  
 

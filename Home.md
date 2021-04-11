@@ -84,7 +84,7 @@ I have changed the batch size values to 200 & 300 and observed the below changes
 
 ![](https://github.com/Nithin46/KDM_ICP10/blob/main/Documents/E.png)
 
-### D. Video Link:  
+### D. Video Link:  https://youtu.be/WCauuuPL5ig
 
 ### E. Conclusion:
 

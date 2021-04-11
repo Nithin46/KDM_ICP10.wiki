@@ -48,9 +48,39 @@ Now, Building a deep learning model. I have selected the model as "sequential" a
 
 ![](https://github.com/Nithin46/KDM_ICP10/blob/main/Documents/15.png)
 
-Finally, find the Test accuracy and prediction of the model.
+Finally, calculated the Test accuracy and prediction of the model.
 
 ![](https://github.com/Nithin46/KDM_ICP10/blob/main/Documents/16.png)
+
+### A) Change the train/test ratio
+
+I have changed the train/test ratios to 0.2/0.8 & 0.4/0.6 and observed the below changes in the test accuracy.
+
+![](https://github.com/Nithin46/KDM_ICP10/blob/main/Documents/A.png)
+
+### B) Change the number of layers
+
+I have added one more layer to the model and removed one to find the comparison with original values and found the below changes.
+
+![](https://github.com/Nithin46/KDM_ICP10/blob/main/Documents/B.png)
+
+### C) Change the Dropout ratio
+
+I have changed the dropout ratio to 0.4 & 0.7 and observed the below changes in the test accuracy.
+
+![](https://github.com/Nithin46/KDM_ICP10/blob/main/Documents/C.png)
+
+### D) Reduce the sampling of negative and neutral tweets
+
+I have modified the negative and neutral ratios to 5000 & 6500 and observed the below changes in the test accuracy.
+
+![](https://github.com/Nithin46/KDM_ICP10/blob/main/Documents/D.png)
+
+### E) Change the batch size
+
+I have changed the batch size values to 200 & 300 and observed the below changes in the test accuracy.
+
+![](https://github.com/Nithin46/KDM_ICP10/blob/main/Documents/E.png)
 
 ### D. Video Link:  
 

@@ -58,6 +58,8 @@ I have changed the train/test ratios to 0.2/0.8 & 0.4/0.6 and observed the below
 
 ![](https://github.com/Nithin46/KDM_ICP10/blob/main/Documents/A.png)
 
+From the above table, we can say that the Test accuracy is more with the fewer Test data. If Test data is more, test accuracy is less.
+
 ### B) Change the number of layers
 
 I have added one more layer to the model and removed one to find the comparison with original values and found the below changes.

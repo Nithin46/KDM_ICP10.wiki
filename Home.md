@@ -56,7 +56,7 @@ Finally, calculated the Test accuracy and prediction of the model.
 
 I have changed the train/test ratios to 0.2/0.8 & 0.4/0.6 and observed the below changes in the test accuracy.
 
-                          ![](https://github.com/Nithin46/KDM_ICP10/blob/main/Documents/A.png)
+![](https://github.com/Nithin46/KDM_ICP10/blob/main/Documents/A.png)
 
 ### B) Change the number of layers
 

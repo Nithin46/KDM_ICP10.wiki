@@ -17,8 +17,35 @@ Then, I had downloaded the Review data and read using the read_csv function.
 
 Next, I had dropped the unnecessary columns in the dataset and then calculated the polarity. After that, performed the visualization graphs using matplot library.
 
-![](https://github.com/Nithin46/KDM_ICP10/blob/main/Documents/3.png)
-![](https://github.com/Nithin46/KDM_ICP10/blob/main/Documents/3.png)
+![](https://github.com/Nithin46/KDM_ICP10/blob/main/Documents/4.png)
+![](https://github.com/Nithin46/KDM_ICP10/blob/main/Documents/5.png)
+![](https://github.com/Nithin46/KDM_ICP10/blob/main/Documents/6.png)
+![](https://github.com/Nithin46/KDM_ICP10/blob/main/Documents/7.png)
+
+Next, in the data preprocessing stage, I had assigned Positive to the df_Positive, Negative to df_Negative, Neutral to df_Neutral, and then equally sampling the dataset to build the model.
+
+![](https://github.com/Nithin46/KDM_ICP10/blob/main/Documents/8.png)
+![](https://github.com/Nithin46/KDM_ICP10/blob/main/Documents/9.png)
+
+After that, performed the text processing. In this stage, I had removed the stop words, punctuations and then converted the data to lower case and finally applied the method to column review text.
+
+![](https://github.com/Nithin46/KDM_ICP10/blob/main/Documents/10.png)
+
+Visualizing the Text Review with Polarity Rating and applied the one-hot encoding on negative, neutral, and positive.
+
+![](https://github.com/Nithin46/KDM_ICP10/blob/main/Documents/11.png)
+
+Applied Train Test Split and vectorization.
+
+![](https://github.com/Nithin46/KDM_ICP10/blob/main/Documents/12.png)
+![](https://github.com/Nithin46/KDM_ICP10/blob/main/Documents/13.png)
+
+Applied the frequency and inverse document frequency on the X_test and X_train
+
+![](https://github.com/Nithin46/KDM_ICP10/blob/main/Documents/14.png)
+
+
+
 
 ### D. Video Link:  
 

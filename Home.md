@@ -6,7 +6,21 @@ The main objective of this assignment is to build a deep learning model by chang
 
 ### C. Design Implementation:
 
-### D. Video Link:  aaaaaaaaaaaa
+First, I'm importing all the required libraries to build the model.
+
+![](https://github.com/Nithin46/KDM_ICP10/blob/main/Documents/1.png)
+
+Then, I had downloaded the Review data and read using the read_csv function.
+
+![](https://github.com/Nithin46/KDM_ICP10/blob/main/Documents/2.png)
+![](https://github.com/Nithin46/KDM_ICP10/blob/main/Documents/3.png)
+
+Next, I had dropped the unnecessary columns in the dataset and then calculated the polarity. After that, performed the visualization graphs using matplot library.
+
+![](https://github.com/Nithin46/KDM_ICP10/blob/main/Documents/3.png)
+![](https://github.com/Nithin46/KDM_ICP10/blob/main/Documents/3.png)
+
+### D. Video Link:  
 
 ### E. Conclusion:
 
